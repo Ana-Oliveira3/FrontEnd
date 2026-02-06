@@ -1,0 +1,155 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif; /* Fonte mais moderna, com fallback */
+  background: linear-gradient(135deg, #1e2227 0%, #0f1419 100%); /* Gradiente sutil para fundo moderno */
+  padding: 50px; /* Aumentei o padding para mais espaço */
+  min-height: 100vh; /* Garante que o fundo cubra toda a tela */
+  color: #f3f4f6;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 30px; /* Mais espaço abaixo */
+  color: #f3f4f6;
+  font-weight: 700; /* Mais peso para destaque */
+  font-size: 2.5rem; /* Tamanho maior para impacto */
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3); /* Sombra sutil no título */
+}
+
+/* Formulário */
+.form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px; /* Mais espaço entre input e botão */
+  margin-bottom: 30px; /* Mais margem inferior */
+}
+
+input {
+  width: 45%; /* Ligeiramente maior para melhor proporção */
+  padding: 14px; /* Padding aumentado */
+  border-radius: 12px; /* Bordas mais arredondadas */
+  border: 1px solid #374151;
+  outline: none;
+  background-color: #2d333a;
+  color: white;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Sombra para profundidade */
+  transition: all 0.3s ease; /* Transição suave */
+}
+
+input::placeholder {
+  color: #9ca3af;
+}
+
+input:focus {
+  border-color: #4f46e5;
+  box-shadow: 0 6px 12px rgba(79, 70, 229, 0.3); /* Sombra azul ao focar */
+}
+
+/* Botões gerais (mantendo cores originais) */
+button {
+  padding: 14px 18px; /* Padding maior */
+  border: none;
+  border-radius: 12px; /* Bordas mais arredondadas */
+  background-color: #4f46e5; /* Mantido para o botão adicionar */
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease; /* Transições mais suaves */
+  font-weight: 600; /* Peso maior */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Sombra para profundidade */
+}
+
+button:hover {
+  opacity: 0.9; /* Hover mais sutil */
+  transform: translateY(-2px); /* Efeito de elevação ao hover */
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3); /* Sombra maior no hover */
+}
+
+/* Área da lista */
+.listcss {
+  display: flex;
+  justify-content: center;
+}
+
+ul {
+  list-style: none;
+  margin-top: 25px; /* Mais margem */
+  width: 100%;
+  max-width: 700px; /* Largura maior para modernidade */
+}
+
+/* Itens da lista */
+li {
+  background: #f3f4f6;
+  color: black;
+  padding: 16px 18px; /* Padding maior */
+  margin-bottom: 15px; /* Mais espaço entre itens */
+  border-radius: 12px; /* Bordas mais arredondadas */
+  display: flex;
+  align-items: center;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15); /* Sombra mais pronunciada */
+  font-size: 16px; /* Fonte ligeiramente maior */
+  transition: all 0.3s ease; /* Transição suave */
+}
+
+li:hover {
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2); /* Sombra maior no hover */
+  transform: translateY(-2px); /* Efeito de elevação */
+}
+
+/* Botões dentro da tarefa */
+li button {
+  padding: 10px 14px; /* Padding ajustado */
+  font-size: 14px; /* Tamanho ligeiramente maior */
+  margin-left: 10px; /* Margem esquerda */
+  border-radius: 10px; /* Bordas arredondadas */
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1); /* Sombra pequena */
+  transition: all 0.3s ease; /* Transições suaves */
+}
+
+/* Botão CONCLUIR - verde (mantido) */
+li button:first-of-type {
+  margin-left: auto;
+  background-color: #22c55e; /* Mantido */
+}
+
+li button:first-of-type:hover {
+  background-color: #16a34a; /* Mantido */
+  transform: translateY(-2px); /* Efeito de elevação */
+  box-shadow: 0 4px 8px rgba(34, 197, 94, 0.3); /* Sombra verde no hover */
+}
+
+/* Botão EXCLUIR - vermelho (mantido) */
+li button:last-of-type {
+  background-color: #ef4444; /* Mantido */
+}
+
+li button:last-of-type:hover {
+  background-color: #dc2626; /* Mantido */
+  transform: translateY(-2px); /* Efeito de elevação */
+  box-shadow: 0 4px 8px rgba(239, 68, 68, 0.3); /* Sombra vermelha no hover */
+}
+
+.completed {
+  text-decoration: line-through;
+  color: #6b7280;
+  background-color: #e5e7eb;
+  display: inline;  /* Mantém inline */
+}
+
+.emoji {
+  font-size: 18px;  /* Tamanho do emoji */
+}
+
+.task-content {
+  display: flex;
+  flex-direction: column;  /* Empilha verticalmente */
+  align-items: center;  /* Centraliza o emoji e texto */
+  gap: 5px;  /* Espaço pequeno entre emoji e texto */
+  flex: 1;  /* Ocupa o espaço disponível no li */
+}
